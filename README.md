@@ -7,7 +7,7 @@ The dataset covers users that installed the game in the first week of March 2025
 
 ## Guide to the repo
 
-The core code is contained in "main.ipynb": this cleans, analyses, and visualises the data. It calls on "requirements.txt" to install all relevant packages.
+The core code is contained in "main.ipynb": this cleans, analyses, and visualises the data. It also integrates some commentary based on the data I last ran the notebook with. This can be modified at the end of the code. The notebook calls on "requirements.txt" to install all relevant packages.
 
 HTML and PDF outputs are saved in "output".
 
