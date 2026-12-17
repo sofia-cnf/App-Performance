@@ -8,4 +8,4 @@ pytz>=2026.6
 playwright>=1.63
 ipykernel>=7.4
 nbformat>=5.11
-urlib3>=2.6
+urllib3>=2.6
