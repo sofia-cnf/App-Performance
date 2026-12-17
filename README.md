@@ -9,7 +9,7 @@ The dataset covers users that installed the game in the first week of March 2025
 
 The core code is contained in "main.ipynb": this cleans, analyses, and visualises the data. It calls on "requirements.txt" to install all relevant packages.
 
-HTML and pdf outputs are saved in "output".
+HTML and PDF outputs are saved in "output".
 
 Granular data is not pushed : a copy must be uploaded to the "data" folder to rerun the code.
 
